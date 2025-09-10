@@ -1,0 +1,40 @@
+# Instrucciones para ejecutar el proyecto Taller 1
+
+## Requisitos
+- Java 21
+- Maven (incluido mvnw)
+
+## Pasos para correr el proyecto
+1. Abre una terminal y navega a la carpeta del proyecto:
+    ```
+    cd C:\Users\USUARIO\Documents\taller\taller1 (o la direccion donde tengas guardada la carpeta del proyecto)
+    ```
+2. Ejecuta el siguiente comando para iniciar la aplicación:
+    ```
+    .\mvnw spring-boot:run
+    ```
+    (Si usas Linux/Mac, reemplaza por `./mvnw spring-boot:run`)
+
+## Configuración
+- No es necesario modificar archivos de configuración para el uso básico.
+- La base de datos H2 se crea automáticamente en la ruta `uploads/h2db/taller1`.
+- Puedes acceder a la consola H2 en: [http://localhost:8080/h2](http://localhost:8080/h2)
+   - JDBC URL: `jdbc:h2:file:./uploads/h2db/taller1`
+   - Usuario: `sa`
+   - Contraseña: (vacío)
+
+## Ruta inicial para acceder al sistema
+- Abre tu navegador y entra a:
+   - [http://localhost:8080/] (redirige a la vista de inicio de torneos)
+   - O directamente: [http://localhost:8080/tournaments/inicio]
+
+## Funcionalidades principales
+- Crear torneo
+- Listar torneos
+- Ver detalle de torneo
+- Borrar torneo
+
+## Notas
+- El sistema solo gestiona atributos primitivos de la clase Tournament (id, name, location, startDate, endDate).
+- Las vistas usan Bootstrap para mejor apariencia.
+- Si realizas cambios en archivos de configuración, reinicia la aplicación.
